@@ -1,0 +1,13 @@
+ID Barang,Nama Barang,Stok Barang
+C001,Levi’s,50
+C002,Lois,70
+C003,Dockers,88
+C004,Uniqlo,90
+P001,Triset,100
+P002,3Second,140
+P003,Erigo,70
+P004,Supreme,98
+S001,Adidas,60
+S002,Nike,49
+S003,Puma,30
+S004,Adinda,5
